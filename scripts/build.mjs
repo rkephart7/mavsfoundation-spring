@@ -262,7 +262,7 @@ function schema(snap, route, origin, info) {
   const biz = {
     '@type': 'GeneralContractor', '@id': origin + '/#business', name: info.brand, url: origin + '/',
     telephone: info.phone, image: origin + '/images/spring-tx-brick-home.webp', priceRange: '$$',
-    address: { '@type': 'PostalAddress', streetAddress: '3336 Spring Stuebner Rd', addressLocality: 'Spring', addressRegion: 'TX', postalCode: '77389', addressCountry: 'US' },
+    address: { '@type': 'PostalAddress', streetAddress: '3336 Spring Stuebner Rd, Suite Y', addressLocality: 'Spring', addressRegion: 'TX', postalCode: '77389', addressCountry: 'US' },
     openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '07:00', closes: '19:00' }],
     areaServed: ['Spring', ...Object.values(info.areas).filter((n) => n !== 'Spring')].map((n) => ({ '@type': 'City', name: n + ', TX' })),
   };
